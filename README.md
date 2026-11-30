@@ -18,6 +18,14 @@ flowchart TD
 - The project record is a proposal covering system scope, integration planning, and proposed evaluation.
 - The diagram shows the study milestones.
 
+## Components
+
+The project record is at concept or design stage. The component selection remains open.
+
+## Pin assignments
+
+Pin allocation is pending in the available project records.
+
 ## Setup and verification
 
 1. Review the proposal scope and identify the intended evaluation milestones.
@@ -26,3 +34,7 @@ flowchart TD
 ## Configuration notes
 
 - The local project folder contains a quotation and proposal document. No hardware pin map is available.
+
+## Release notes
+
+- Proposal scope only. No confirmed hardware inventory, implementation, or pin map is included.
