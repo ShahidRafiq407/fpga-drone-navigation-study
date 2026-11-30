@@ -17,3 +17,12 @@ flowchart TD
 
 - The project record is a proposal covering system scope, integration planning, and proposed evaluation.
 - The diagram shows the study milestones.
+
+## Setup and verification
+
+1. Review the proposal scope and identify the intended evaluation milestones.
+2. Use the diagram as a project plan. An implementation, hardware configuration, and test record remain open.
+
+## Configuration notes
+
+- The local project folder contains a quotation and proposal document. No hardware pin map is available.
