@@ -2,7 +2,7 @@
 
 A proposal that scoped a drone navigation study around an FPGA and defined the work needed to evaluate the idea.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete FPGA Drone Navigation Study guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/fpga-drone-navigation-study/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete FPGA Drone Navigation Study guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/fpga-drone-obstacle-avoidance/).
 
 **Stage** · Proposal
 
